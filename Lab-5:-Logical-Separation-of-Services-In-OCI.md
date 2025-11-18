@@ -1,4 +1,4 @@
-_**Logical Separation of Services In OCI**_
+# Logical Separation of Services In OCI
 
 <img width="437" height="544" alt="image" src="https://github.com/user-attachments/assets/62083d80-ff0e-4f49-87c0-34eb829882d7" />
 
@@ -9,9 +9,10 @@ Under it, you create Application Compartments to logically group and isolate you
 
 Services compartments are the nested compartments created inside a parent compartment (like an application compartment). It is used to further structure and separate resource
 
-_**Practical Implementation of Compartments and Sub-Compartments in OCI**_
+## Practical Implementation of Compartments and Sub-Compartments in OCI
 
-**Basic Navigation used to create Compartment in OCI**
+### Basic Navigation used to create Compartment in OCI
+
 
 <img width="530" height="539" alt="image" src="https://github.com/user-attachments/assets/7c250a25-35d2-472c-a9aa-8548a000892e" />
 
@@ -28,7 +29,7 @@ Your application will be created here
 
 
 
-**Creation of Services (Child) compartments under the Application compartment**
+## Creation of Services (Child) compartments under the Application compartment
 
 <img width="781" height="571" alt="image" src="https://github.com/user-attachments/assets/4de73f6e-07d8-4dc4-a658-7c6ef99226d2" />
 

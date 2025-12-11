@@ -66,7 +66,7 @@
 
 <img width="1918" height="807" alt="image" src="https://github.com/user-attachments/assets/00a3a701-f118-4f58-894e-2f93c31f9eea" />
 
-## Conversion prem format key to ppk format key
+## Conversion pem format key to ppk format key
 
 > Open puttygen
 

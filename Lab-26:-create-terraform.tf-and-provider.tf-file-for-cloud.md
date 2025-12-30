@@ -140,7 +140,7 @@ region | Specifies target OCI region
 
 <img width="1912" height="492" alt="image" src="https://github.com/user-attachments/assets/335e9af8-fece-4779-b642-2869427ae462" />
 
-<img width="1500" height="977" alt="image" src="https://github.com/user-attachments/assets/0aed24ec-43ac-4e49-b527-e3602c779271" />
+<img width="1492" height="985" alt="image" src="https://github.com/user-attachments/assets/56d6a705-55bf-48d7-ab13-aaca084642e5" />
 
 <img width="1492" height="965" alt="image" src="https://github.com/user-attachments/assets/e759e1bf-4841-47cb-9fd7-c78e23a2430d" />
 

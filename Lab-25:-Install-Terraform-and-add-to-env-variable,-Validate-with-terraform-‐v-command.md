@@ -108,3 +108,5 @@ Ready for use
 <img width="1487" height="947" alt="image" src="https://github.com/user-attachments/assets/ad8003af-fd30-4c67-b12d-c4ab7e43a83a" />
 
 **Reboot the laptop and then try again**
+
+<img width="1502" height="991" alt="image" src="https://github.com/user-attachments/assets/6f002dab-5489-4e32-9f14-3acace25c1f2" />

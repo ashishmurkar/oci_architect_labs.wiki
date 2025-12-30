@@ -1,4 +1,4 @@
-# Purpose of Terraoform software
+# Purpose of Terraform software
 
 Terraform is an Infrastructure as Code (IaC) tool used to provision, manage, and version cloud infrastructure using declarative configuration files.
 It enables automated, consistent, and repeatable deployment of resources across multiple cloud platforms such as OCI, Azure, and GCP.
@@ -99,3 +99,12 @@ Ready for use
 
 <img width="1897" height="255" alt="image" src="https://github.com/user-attachments/assets/95d35e41-8f04-4c4e-ab5b-d1ce3df4a74d" />
 
+<img width="1918" height="1003" alt="image" src="https://github.com/user-attachments/assets/97a76fb5-0f6d-42be-9fbf-448ea27afd4c" />
+
+<img width="707" height="773" alt="image" src="https://github.com/user-attachments/assets/cd49b264-52ec-467a-9146-7e5300efc684" />
+
+<img width="621" height="667" alt="image" src="https://github.com/user-attachments/assets/773cfce0-756e-4e71-8688-c4249533de4a" />
+
+<img width="1487" height="947" alt="image" src="https://github.com/user-attachments/assets/ad8003af-fd30-4c67-b12d-c4ab7e43a83a" />
+
+**Reboot the laptop and then try again**

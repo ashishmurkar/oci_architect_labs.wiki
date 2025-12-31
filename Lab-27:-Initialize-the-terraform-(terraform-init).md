@@ -66,3 +66,12 @@ validate and enter value yes
 
 <img width="1912" height="758" alt="image" src="https://github.com/user-attachments/assets/7510edb4-a50f-4ab9-84fb-08edeee6c2d0" />
 
+## Addition of files to git ignore and then commit (screenshots)
+
+<img width="1491" height="978" alt="image" src="https://github.com/user-attachments/assets/683dfc23-77ae-4df0-8a79-b7e9eee75d67" />
+
+<img width="1493" height="965" alt="image" src="https://github.com/user-attachments/assets/4e5986b3-79a9-426a-a558-e85a905c561a" />
+
+<img width="1491" height="962" alt="image" src="https://github.com/user-attachments/assets/40a0d59c-f453-4c6d-b1fd-738c3a6d70cd" />
+
+<img width="1238" height="637" alt="image" src="https://github.com/user-attachments/assets/fd3453a7-5080-4b9c-8e51-f0980faad334" />

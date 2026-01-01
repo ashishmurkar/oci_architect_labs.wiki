@@ -1,0 +1,66 @@
+# Purpose of a Spoke Network
+
+**A spoke network** is used to host application workloads in isolation, while relying on a central hub network for shared connectivity, security, and governance.
+
+**🔹 Why Spoke Networks Are Used**
+
+**Application Isolation**
+
+> Each application (e.g., Flipkart app) runs in its own VCN
+
+> Issues in one app do not affect others
+
+**Centralized Security (via Hub)**
+
+> Internet access, firewalls, WAF, and inspection are handled in the hub
+
+> Spokes remain private and secure
+
+**Scalability**
+
+> New applications = new spoke
+
+> No redesign of existing networks required
+
+**Controlled Traffic Flow**
+
+> Spoke traffic is routed through the hub using DRG
+
+> Enables inspection, logging, and policy enforcement
+
+**Least Privilege Networking**
+
+> Spokes have only the routes and access they need
+
+> Reduces attack surface
+
+**🔹 Spoke Network in Flipkart Context**
+
+> For a Flipkart-like application:
+
+> Web, App, and DB tiers run in private subnets
+
+> No direct internet exposure
+
+> Outbound traffic goes through hub-managed NAT / firewall
+
+> Inter-service communication is secured via DRG routing
+
+## Screenshots
+
+**Flip_network_comp**
+<img width="1500" height="977" alt="image" src="https://github.com/user-attachments/assets/3622e098-8b15-4ddb-91dd-3591e28a18fd" />
+
+**Flip_compute&storage_comp**
+<img width="1490" height="971" alt="image" src="https://github.com/user-attachments/assets/575a6ad7-4362-4062-976e-0c05588eb7f5" />
+
+<img width="1502" height="986" alt="image" src="https://github.com/user-attachments/assets/98a37c18-0329-44f7-9d59-b559bd8998e3" />
+
+<img width="1506" height="972" alt="image" src="https://github.com/user-attachments/assets/c1b15185-17dc-4adb-af12-10d6f600e380" />
+
+<img width="1918" height="866" alt="image" src="https://github.com/user-attachments/assets/e1039f31-04ae-41dc-84a3-5c96d40bbfab" />
+
+<img width="1497" height="972" alt="image" src="https://github.com/user-attachments/assets/160b575a-bab7-430f-a044-15a4bdf5d6e9" />
+
+<img width="1903" height="867" alt="image" src="https://github.com/user-attachments/assets/b75a693d-bb5b-454d-a813-c97aa438b359" />
+

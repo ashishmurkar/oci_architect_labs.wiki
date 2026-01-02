@@ -87,3 +87,21 @@
 <img width="1915" height="835" alt="image" src="https://github.com/user-attachments/assets/7621c340-40f5-4294-b154-99ae3727d295" />
 
 <img width="1911" height="870" alt="image" src="https://github.com/user-attachments/assets/bb88862e-3c04-472d-83be-9eab79335b83" />
+
+**nat_gateway creation**
+<img width="1501" height="971" alt="image" src="https://github.com/user-attachments/assets/2b2d18a9-e54a-4b71-b70e-53aebe80ba9c" />
+
+<img width="1692" height="392" alt="image" src="https://github.com/user-attachments/assets/932255cb-73a9-40e8-b88e-220e026d77bc" />
+
+**public and private route table creation**
+<img width="1491" height="970" alt="image" src="https://github.com/user-attachments/assets/0cc9848f-d20d-4533-8d69-a10fa4fa5281" />
+
+<img width="1487" height="981" alt="image" src="https://github.com/user-attachments/assets/8c8f0c50-e040-49f7-a504-94cc9b3ffd9c" />
+
+<img width="1490" height="973" alt="image" src="https://github.com/user-attachments/assets/1d81f9ed-4ce3-415f-a747-d7dc4d240c2a" />
+
+<img width="1918" height="727" alt="image" src="https://github.com/user-attachments/assets/30cdcb7f-52fd-4463-9b4b-bd0dbec06861" />
+
+<img width="1497" height="977" alt="image" src="https://github.com/user-attachments/assets/b7fa4427-9106-4ee9-a22b-ccdd950b7dda" />
+
+<img width="1918" height="838" alt="image" src="https://github.com/user-attachments/assets/4f8a38dc-8382-457a-b1d7-c20fdf411901" />

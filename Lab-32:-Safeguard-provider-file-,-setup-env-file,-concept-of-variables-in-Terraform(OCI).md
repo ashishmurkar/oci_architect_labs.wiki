@@ -41,3 +41,100 @@ variables.tf | Makes code reusable & dynamic
 .gitignore | Prevents secret leakage
 
 <hr><h2>🎯 Final Takeaway</h2><blockquote><p><em>In OCI Terraform labs, safeguarding provider files, using environment files, and implementing variables are mandatory best practices to ensure security, scalability, and professional-grade infrastructure automation
+
+
+## Step-by-Step: Safeguarding OCI Provider Using `.env` File
+
+### Step 1: Generate and Store OCI API Key
+
+Generate an OCI API signing key and store the private key securely on your local system.
+
+Example path:
+
+```
+~/.oci/oci_api_key.pem
+```
+
+---
+
+### Step 2: Configure Provider File Without Hardcoding Secrets
+
+Create `provider.tf` and reference variables only.
+
+```hcl
+provider "oci" {
+  tenancy_ocid     = var.tenancy_ocid
+  user_ocid        = var.user_ocid
+  fingerprint      = var.fingerprint
+  private_key_path = var.private_key_path
+  region           = var.region
+}
+```
+
+---
+
+### Step 3: Declare Variables
+
+Create `variables.tf` to define required input variables.
+
+```hcl
+variable "tenancy_ocid" { type = string }
+variable "user_ocid" { type = string }
+variable "fingerprint" { type = string }
+variable "private_key_path" { type = string }
+variable "region" { type = string }
+```
+
+---
+
+### Step 4: Create Environment File (`.env`)
+
+Store sensitive values using Terraform-supported environment variables.
+
+```env
+TF_VAR_tenancy_ocid=ocid1.tenancy.oc1...
+TF_VAR_user_ocid=ocid1.user.oc1...
+TF_VAR_fingerprint=aa:bb:cc:dd
+TF_VAR_private_key_path=~/.oci/oci_api_key.pem
+TF_VAR_region=ap-mumbai-1
+```
+
+---
+
+### Step 5: Load Environment Variables
+
+Load the `.env` file into the current shell session.
+
+```bash
+export $(grep -v '^#' .env | xargs)
+```
+
+---
+
+### Step 6: Protect Sensitive Files from Git
+
+Add the following entries to `.gitignore`.
+
+```gitignore
+.env
+*.pem
+```
+
+---
+
+###
+
+## Screenshots
+
+<img width="1803" height="947" alt="image" src="https://github.com/user-attachments/assets/d2d4d6d3-aecd-48dd-b2a2-e3f4f9d1205b" />
+
+<img width="1797" height="415" alt="image" src="https://github.com/user-attachments/assets/2f3e906a-2e2e-4f51-a524-51e6367de354" />
+
+<img width="1810" height="677" alt="image" src="https://github.com/user-attachments/assets/341f2f59-c8d4-43e0-a3e4-0150ccfbe5d3" />
+
+<img width="1807" height="923" alt="image" src="https://github.com/user-attachments/assets/65c2d25b-3034-427f-8d4c-34d9e3b1e0ed" />
+
+<img width="1506" height="567" alt="image" src="https://github.com/user-attachments/assets/0a0325d6-7e91-43d1-bdaf-496689db9100" />
+
+<img width="1137" height="725" alt="image" src="https://github.com/user-attachments/assets/ba080ca7-4a0e-48df-93e7-a43ca2b283c4" />
+

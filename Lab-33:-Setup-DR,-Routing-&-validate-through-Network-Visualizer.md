@@ -155,3 +155,13 @@ A **DRG** is a virtual router that provides a path for private network traffic b
 
 <img width="1566" height="767" alt="image" src="https://github.com/user-attachments/assets/6979f911-5f1b-4312-b5f0-0066e8c91afd" />
 
+<img width="1807" height="1015" alt="image" src="https://github.com/user-attachments/assets/3b83cb65-0e78-4325-a64a-812976c25203" />
+
+<img width="1688" height="517" alt="image" src="https://github.com/user-attachments/assets/692de0da-4926-4f20-90ec-32e5413bee5d" />
+
+<img width="1587" height="856" alt="image" src="https://github.com/user-attachments/assets/9e77cfca-ae58-4d5e-b57e-b91e4d855207" />
+
+<img width="1803" height="961" alt="image" src="https://github.com/user-attachments/assets/1e743d10-c080-4175-93bf-35438a3118eb" />
+
+<img width="1716" height="618" alt="image" src="https://github.com/user-attachments/assets/dbc52a84-4867-4496-865d-e1c1434bef90" />
+

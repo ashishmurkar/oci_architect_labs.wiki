@@ -1,4 +1,4 @@
-# What is a Block Volume?
+## # What is a Block Volume?
 
 A Block Volume in OCI is network-attached storage that you can attach to a compute instance (like an extra hard disk).
 
@@ -133,3 +133,65 @@ to display the physical volume created
 pvdisplay /dev/sdb1
 
 <img width="1239" height="1031" alt="image" src="https://github.com/user-attachments/assets/253f8dca-3fa6-43c0-8807-0c1d1234a1a2" />
+
+## steps to create volume group
+
+**execute command **
+
+vgcreate vg_flip /dev/sdb1
+
+<img width="868" height="530" alt="image" src="https://github.com/user-attachments/assets/4939904c-2a0e-4474-bc77-45129d742965" />
+
+**to display create vg us below command**
+vgdisplay vg_flip
+
+<img width="847" height="537" alt="image" src="https://github.com/user-attachments/assets/108b9c1f-b90e-44fb-8787-cb8640e0c21d" />
+
+## steps to create logical volume and map it to our volume group
+
+lvcreate -l 25599 -n lv_flip vg_flip
+
+<img width="849" height="540" alt="image" src="https://github.com/user-attachments/assets/1aa2f53e-1b97-4749-8546-9cc4c872dd02" />
+
+**Execute lsblk to check the disk blocks. Now it shows the created logical volume.**
+
+<img width="868" height="527" alt="image" src="https://github.com/user-attachments/assets/a91aa533-48c1-4fcd-98df-7a1d0bab382f" />
+
+**To map the details of the logical volume created.**
+
+ls -l /dev/mapper/vg_flip-lv_flip
+
+<img width="837" height="521" alt="image" src="https://github.com/user-attachments/assets/cca1aa21-3b95-4a25-917d-ab9902a8d57b" />
+
+
+**format the logical volume by using below command**
+
+mkfs.ext4 /dev/mapper/vg_flip-lv_flip
+
+<img width="858" height="523" alt="image" src="https://github.com/user-attachments/assets/6905410d-1629-431d-837b-1b5747b5b79b" />
+
+## steps to mount the logical volume
+
+**Create a directory(folder). Now we mount the created logical volume here. So we are converting the directory as a drive.**
+
+<img width="837" height="587" alt="image" src="https://github.com/user-attachments/assets/193e3f2b-e4b6-4d99-9fb5-dfd45a4b3267" />
+
+**Mount the logical voulume to the directory we created(i.e /flip)**
+
+mount -t ext4 /dev/mapper/vg_flip-lv_flip /flip
+
+<img width="835" height="585" alt="image" src="https://github.com/user-attachments/assets/c379469c-cae0-485c-8d92-0171d86c095e" />
+
+**Execute df -h to see if the logical volume is mounted to the mount point i.e here /flip**
+
+<img width="848" height="587" alt="image" src="https://github.com/user-attachments/assets/4a1d99c7-9dd2-494f-a198-318c723554ba" />
+
+**To attach the block volume permenantly. we need to add this to etc files. So first take backup of the system files i.e fstab file
+
+Go to the directory. Copy the file we want to backup**
+
+<img width="842" height="526" alt="image" src="https://github.com/user-attachments/assets/b6d4f497-2850-43d6-b705-f2b7dd7a3571" />
+
+**Now edit the fstab file. Append the command to permanently attach the block volume.**
+
+vi /etc/fstab

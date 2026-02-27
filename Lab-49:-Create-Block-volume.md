@@ -195,3 +195,13 @@ Go to the directory. Copy the file we want to backup**
 **Now edit the fstab file. Append the command to permanently attach the block volume.**
 
 vi /etc/fstab
+
+In the last line add the following command
+
+/dev/mapper/groupVolumeName-logicalVolumeName /MountPoint ext4 defaults,_netdev,nofail 0 2
+
+/dev/mapper/vg_flip_app-lv_flip_bv /flip ext4 defaults,_netdev,nofail 0 2
+
+<img width="873" height="522" alt="image" src="https://github.com/user-attachments/assets/aaa5a82e-3e9d-4a65-bd71-3c7c1d3d636b" />
+
+<img width="852" height="530" alt="image" src="https://github.com/user-attachments/assets/3889588e-cf1f-4def-b8fe-7f68893c6801" />

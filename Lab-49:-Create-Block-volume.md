@@ -200,8 +200,14 @@ In the last line add the following command
 
 /dev/mapper/groupVolumeName-logicalVolumeName /MountPoint ext4 defaults,_netdev,nofail 0 2
 
-/dev/mapper/vg_flip_app-lv_flip_bv /flip ext4 defaults,_netdev,nofail 0 2
+/dev/mapper/vg_flip-lv_flip /flip ext4 defaults,_netdev,nofail 0 2
 
-<img width="873" height="522" alt="image" src="https://github.com/user-attachments/assets/aaa5a82e-3e9d-4a65-bd71-3c7c1d3d636b" />
+<img width="854" height="528" alt="image" src="https://github.com/user-attachments/assets/367836a2-1466-4903-b46d-041980c9f71c" />
 
 <img width="852" height="530" alt="image" src="https://github.com/user-attachments/assets/3889588e-cf1f-4def-b8fe-7f68893c6801" />
+
+## check the block volume after instance reboot
+
+<img width="1918" height="549" alt="image" src="https://github.com/user-attachments/assets/27198887-0b3c-4ae5-8bcc-26bb99cbac6c" />
+<img width="1918" height="549" alt="image" src="https://github.com/user-attachments/assets/27198887-0b3c-4ae5-8bcc-26bb99cbac6c" />
+

@@ -142,3 +142,9 @@ oci os object put -bn flip-bucket --file scripts04032026.tar
 
 <img width="1910" height="831" alt="image" src="https://github.com/user-attachments/assets/183a6698-253f-435c-9d4b-d17b7ab6fcac" />
 
+**use the below command to get the file back to the linux server**
+```
+oci os object get -bn flip-bucket --name scripts04032026.tar --file scripts04032026.tar
+
+```
+<img width="1181" height="282" alt="image" src="https://github.com/user-attachments/assets/fd081b56-e353-4097-92d2-eb360e58e742" />

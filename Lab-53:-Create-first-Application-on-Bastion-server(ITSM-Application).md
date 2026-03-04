@@ -77,3 +77,37 @@ vi index.html
 
 <img width="1615" height="730" alt="image" src="https://github.com/user-attachments/assets/ad08f7a0-f710-4a36-aa7a-433540f4c133" />
 
+**check the srver level firewall by using below command**
+```
+systemctl status firewalld
+```
+
+<img width="1052" height="555" alt="image" src="https://github.com/user-attachments/assets/eb3b3c5e-dc21-4ac1-8b16-72142968db75" />
+**server level firewall is active**
+
+**to check the ports allowed by firewall**
+```
+firewall-cmd --list-ports
+```
+<img width="1188" height="160" alt="image" src="https://github.com/user-attachments/assets/82f8e9d3-d269-47e6-af64-75892ecfeaf8" />
+**blank means no port is allowed**
+
+**to allow on port 80 use below command**
+
+```
+firewall-cmd --permanent --zone=public --add-port=80/tcp
+```
+<img width="1197" height="257" alt="image" src="https://github.com/user-attachments/assets/67359248-84ec-43c9-80fc-0386276de52b" />
+
+**restart firewall**
+
+```
+systemctl restart firewalld
+```
+<img width="1081" height="356" alt="image" src="https://github.com/user-attachments/assets/5dd67b9d-366e-4f15-b053-88a72a6369d3" />
+
+**port 80 is added**
+
+<img width="1918" height="982" alt="image" src="https://github.com/user-attachments/assets/173bc5ea-8bb8-4343-b721-c23ca43a8a2b" />
+
+**our application can be accessed through web browser**

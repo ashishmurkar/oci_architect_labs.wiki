@@ -9,7 +9,7 @@ Not your local laptop directly.
 
 ## steps 
 
-**step 1: login to your Application VM**
+## **step 1: login to your Application VM**
 
 <img width="845" height="533" alt="image" src="https://github.com/user-attachments/assets/e99ee92d-8cd0-4300-9e4f-3b459809c9f9" />
  
@@ -23,7 +23,7 @@ tar -cvf scripts04032026.tar scripts
 
 <img width="830" height="520" alt="image" src="https://github.com/user-attachments/assets/7fc8afb7-9d9c-400f-ba96-c5543620b563" />
 
-**step 3: attach NAT gateway to flip pvt subnet for downloading the softwares from the internet**
+## **step 3: attach NAT gateway to flip pvt subnet for downloading the softwares from the internet**
 
 <img width="1929" height="822" alt="image" src="https://github.com/user-attachments/assets/92f26de1-efd9-4e15-804d-3f83423ce270" />
 

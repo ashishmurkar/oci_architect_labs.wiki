@@ -73,3 +73,7 @@ vi index.html
 **there is no ingress rule on port 22**
 
 **add SL in hub pub subnet on port 80**
+<img width="1615" height="730" alt="image" src="https://github.com/user-attachments/assets/ad08f7a0-f710-4a36-aa7a-433540f4c133" />
+
+<img width="1615" height="730" alt="image" src="https://github.com/user-attachments/assets/ad08f7a0-f710-4a36-aa7a-433540f4c133" />
+

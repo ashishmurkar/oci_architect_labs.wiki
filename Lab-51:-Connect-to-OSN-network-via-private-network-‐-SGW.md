@@ -13,8 +13,7 @@ All IAD Services in Oracle Services Network
 
 <img width="1601" height="682" alt="image" src="https://github.com/user-attachments/assets/4de300be-2a99-475a-abec-539fd420511f" />
 
-
-2️⃣ Update Route Table
+## Update Route Table
 
 Go to Route Table attached to Private Subnet
 

@@ -96,3 +96,9 @@ A listener in a load balancer is a configuration that accepts incoming traffic o
 
 <img width="1915" height="633" alt="image" src="https://github.com/user-attachments/assets/7953b5f0-6941-466e-ae73-4a55dedfb20f" />
 **rectified firewall is blocking traffic on port 80, so allowed traffic on port 80 and lb health changed to ok**
+
+**copy the lb public ip and try to open it on browser**
+<img width="1918" height="730" alt="image" src="https://github.com/user-attachments/assets/d0898761-ae9f-4a93-98ae-b2bc4effc46f" />
+
+<img width="1918" height="938" alt="image" src="https://github.com/user-attachments/assets/16523d0c-33b7-46fd-930c-51564726038d" />
+

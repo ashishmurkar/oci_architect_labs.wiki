@@ -33,3 +33,7 @@ Now, you will receive email to confirm subscription, click on confirm
 <img width="1713" height="701" alt="image" src="https://github.com/user-attachments/assets/17f93fdc-53a9-4b12-8e76-e1c2e7eda1f5" />
  subscription added
 
+generally these topics need to be created
+
+<img width="1655" height="610" alt="image" src="https://github.com/user-attachments/assets/af62f710-a694-41c2-9aed-5ee7a8f9960b" />
+

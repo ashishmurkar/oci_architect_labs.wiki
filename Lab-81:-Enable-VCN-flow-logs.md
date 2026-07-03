@@ -55,5 +55,16 @@ Now, enable flow log
 
 <img width="1917" height="860" alt="image" src="https://github.com/user-attachments/assets/366808f7-d2f4-4bdd-9179-d8d9550b64c9" />
 
-<img width="1522" height="786" alt="image" src="https://github.com/user-attachments/assets/0f4758d0-903c-4592-b834-1c0f6993ac1c" />
+<img width="1895" height="841" alt="image" src="https://github.com/user-attachments/assets/88a4ed92-f4ce-41c3-8b6e-3252b2682cd2" />
 
+click on enable log
+
+<img width="1911" height="857" alt="image" src="https://github.com/user-attachments/assets/12ff080f-4af8-49a8-8505-6e53b3d42b8c" />
+
+click on explore log to analyse
+
+<img width="1917" height="817" alt="image" src="https://github.com/user-attachments/assets/21a855a3-0fa1-4f04-b05d-1e6b5ced9bd5" />
+
+click on explore with log search with hourly time filter
+
+<img width="1911" height="851" alt="image" src="https://github.com/user-attachments/assets/5531b6c3-f013-430d-a73b-2c72ef8f5e35" />

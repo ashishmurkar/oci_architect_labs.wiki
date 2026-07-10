@@ -95,3 +95,41 @@ Kubernetes manages everything as an API resource. This command asks the API serv
 It then displays a table of all supported resource types.
 
 <img width="932" height="637" alt="image" src="https://github.com/user-attachments/assets/e384855b-c2f1-49ab-923b-c39cd993f563" />
+
+**4. kubctl get pods**
+
+Displays all pods running in the current namespace along with their status.
+
+<img width="397" height="55" alt="image" src="https://github.com/user-attachments/assets/fd1cd49d-7f91-474b-94d8-b87fb63ec4f7" />
+
+there are no pods running in our namespace default pod
+
+**5. kubectl create namespace **
+
+this command is use to create namespace
+
+<img width="480" height="77" alt="image" src="https://github.com/user-attachments/assets/57eafa63-fa47-4acd-9fce-d249b05ac521" />
+
+Now to check the pods running in the namespace we created use the command kubctl get pods -n app
+
+<img width="490" height="57" alt="image" src="https://github.com/user-attachments/assets/61c34676-6262-4630-8011-74b1275ecb2c" />
+
+## Creation of deployment in the namespace we created
+
+the below command is for creation of deployment
+
+```
+kubectl create deployment app-deploy --image=nginx:latest --replicas=2 -n app
+
+```
+<img width="882" height="85" alt="image" src="https://github.com/user-attachments/assets/47857222-652a-4983-922d-daa1363aa4d5" />
+
+now check the pods running or not using the below command
+
+```
+kubectl get pods -n app
+
+```
+<img width="697" height="86" alt="image" src="https://github.com/user-attachments/assets/693f39b0-2880-4ae1-b022-57b6581373ff" />
+
+
